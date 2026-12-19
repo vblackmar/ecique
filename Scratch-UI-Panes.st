@@ -1,0 +1,1 @@
+Morph subclass: #OffscreenWorldMorph	instanceVariableNames: 'damageRecorder frame '	classVariableNames: ''	poolDictionaries: ''	category: 'Scratch-UI-Panes'!!OffscreenWorldMorph commentStamp: 'jm 10/12/2005 13:47' prior: 0!
