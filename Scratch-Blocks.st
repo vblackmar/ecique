@@ -1,0 +1,1 @@
+BorderedMorph subclass: #ArgMorph	instanceVariableNames: 'labelMorph '	classVariableNames: 'DropDownMenuForm '	poolDictionaries: ''	category: 'Scratch-Blocks'!!ArgMorph commentStamp: 'jm 3/15/2003 12:22' prior: 0!
