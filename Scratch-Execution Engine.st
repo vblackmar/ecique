@@ -1,0 +1,1 @@
+Object subclass: #ScratchEvent	instanceVariableNames: 'name argument '	classVariableNames: ''	poolDictionaries: ''	category: 'Scratch-Execution Engine'!!ScratchEvent commentStamp: 'jm 3/22/2005 10:52' prior: 0!
